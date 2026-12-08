@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bt as e,Lt as t,P as n,Qt as r,d as i,dn as a,jn as o,sn as s,zt as c}from"#entry";import{t as l}from"./BpRDTEDy.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=u,f=n(t(()=>({mode:d.mode,size:d.size,customize:d.customize})));return(t,n)=>typeof u.name==`string`?(s(),c(o(l),r({key:0,name:u.name},o(f)),null,16,[`name`])):o(i)(u.name)?e(``,!0):(s(),c(a(u.name),{key:1}))}};export{u as t};
